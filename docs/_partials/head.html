@@ -3,7 +3,7 @@
   Se pega IDENTICO en cada pagina entre los marcadores BEGIN/END, salvo los marcadores {...}
   (titulo, descripcion). <!doctype>, <html>, <head>, charset y viewport son de la pagina.
   cfp.html mantiene su <meta http-equiv="refresh"> justo tras viewport y NO carga hackon.js.
-  Para actualizar: buscar/reemplazar el bloque en las 12 paginas.
+  Para actualizar: buscar/reemplazar el bloque en las 11 paginas.
 -->
 <!doctype html>
 <html lang="es">
@@ -13,8 +13,9 @@
   <!-- BEGIN site-head v1 -->
   <title>{Titulo de pagina} · HackOn 2027</title>
   <meta name="description" content="{descripcion}">
-  <meta name="color-scheme" content="light">
-  <meta name="theme-color" content="#FFFFFF">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#140C0B">
+  <script>try{if(localStorage.getItem("hackon-theme")==="light"){document.querySelector('meta[name="color-scheme"]').content="light";document.querySelector('meta[name="theme-color"]').content="#F6F5F3"}}catch(e){}document.documentElement.classList.add("js")</script>
   <link rel="icon" type="image/png" href="/assets/img/icons_download/escudo.png">
   <link rel="apple-touch-icon" href="/assets/img/icons_download/HackOn_Cuadrado_2027_Blanco.png">
   <meta property="og:type" content="website">
@@ -22,9 +23,8 @@
   <meta property="og:description" content="{descripcion}">
   <meta property="og:image" content="https://hackon.es/assets/img/pics_2026/3.jpg">
   <meta property="og:locale" content="es_ES">
-  <link rel="preload" href="/assets/fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/hackon.css">
-  <script>document.documentElement.classList.add('js')</script>
   <script type="module" src="/assets/js/hackon.js"></script>
   <!-- END site-head -->
 </head>

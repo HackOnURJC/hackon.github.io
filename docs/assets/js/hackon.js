@@ -221,9 +221,9 @@ export function initCountdown() {
         const mins = total % 60;
         text = `${pad(days, 3)} d · ${pad(hours, 2)} h · ${pad(mins, 2)} min`;
       } else if (now <= end) {
-        text = 'En curso';
+        text = '¡En marcha!';
       } else {
-        text = 'Edición celebrada';
+        text = 'Edición celebrada: ¡gracias por venir!';
       }
       if (el.textContent !== text) el.textContent = text;
     }
@@ -377,10 +377,32 @@ export function initCopy() {
   }
 }
 
+/* ----------------------------------------------------------------- theme */
+const THEME_KEY = 'hackon-theme';
+const THEME_BAR = { dark: '#140C0B', light: '#F6F5F3' };
+export function initTheme() {
+  const button = $('.theme-toggle');
+  const scheme = $('meta[name="color-scheme"]');
+  const bar = $('meta[name="theme-color"]');
+  if (!button || !scheme) return;
+  const apply = (mode) => { scheme.content = mode; if (bar) bar.content = THEME_BAR[mode]; };
+  const stored = () => { try { return localStorage.getItem(THEME_KEY) === 'light' ? 'light' : 'dark'; } catch { return 'dark'; } };
+  button.addEventListener('click', () => {
+    const next = scheme.content === 'light' ? 'dark' : 'light';
+    try { if (next === 'light') localStorage.setItem(THEME_KEY, 'light'); else localStorage.removeItem(THEME_KEY); } catch { /* sin almacenamiento: solo esta visita */ }
+    if (!document.startViewTransition || reducedMotion()) { apply(next); return; }
+    const root = document.documentElement;
+    root.dataset.vt = 'theme';
+    document.startViewTransition(() => apply(next)).finished.finally(() => { delete root.dataset.vt; });
+  });
+  window.addEventListener('storage', (e) => { if (e.key === THEME_KEY) apply(stored()); }); // otra pestana
+  window.addEventListener('pageshow', (e) => { if (e.persisted) apply(stored()); }); // vuelta desde bfcache
+}
+
 /* ------------------------------------------------------------------ init */
 const inits = [
   initNav, initCommandFallback, initClosedbyFallback, initDialogDeepLink,
-  initCountdown, initAgendaLive, initLightbox, initDevelop, initCopy,
+  initCountdown, initAgendaLive, initLightbox, initDevelop, initCopy, initTheme,
 ];
 for (const fn of inits) {
   try { fn(); } catch (error) { console.error(`[hackon] ${fn.name}`, error); }

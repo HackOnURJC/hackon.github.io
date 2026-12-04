@@ -2,7 +2,10 @@
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="site-logo" href="/"><img src="/assets/img/icons_download/HackOn_Horizontal_2027_Negro-480.webp" width="480" height="134" alt="HackOn 2027 — inicio"></a>
+    <a class="site-logo" href="/" aria-label="HackOn 2027 — inicio">
+      <img class="logo--on-dark" src="/assets/img/icons_download/HackOn_Horizontal_2027_Blanco-480.webp" width="480" height="134" alt="">
+      <img class="logo--on-light" src="/assets/img/icons_download/HackOn_Horizontal_2027_Negro-480.webp" width="480" height="134" alt="" loading="lazy">
+    </a>
     <nav class="site-nav" aria-label="Principal">
       <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
         <svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"/></svg><span>Menú</span>
@@ -30,6 +33,12 @@
         <li class="nav-cta"><a class="btn" href="/cfp.html">CFP</a></li>
       </ul>
     </nav>
+    <button class="theme-toggle" type="button">
+      <svg class="icon theme-to-light" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-sun"/></svg>
+      <svg class="icon theme-to-dark" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-moon"/></svg>
+      <span class="visually-hidden theme-to-light">Encender las luces (modo claro)</span>
+      <span class="visually-hidden theme-to-dark">Apagar las luces (modo oscuro)</span>
+    </button>
   </div>
 </header>
 <!-- END site-header -->

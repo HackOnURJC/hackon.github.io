@@ -6,8 +6,9 @@
   <!-- BEGIN site-head v1 -->
   <title>HackOn 2027 · El primer evento de Ciberseguridad en la URJC</title>
   <meta name="description" content="HackOn 2027, el primer evento de ciberseguridad de la URJC: 19 y 20 de febrero de 2027. Ponencias, talleres y CTF abiertos a todo el mundo.">
-  <meta name="color-scheme" content="light">
-  <meta name="theme-color" content="#FFFFFF">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#140C0B">
+  <script>try{if(localStorage.getItem("hackon-theme")==="light"){document.querySelector('meta[name="color-scheme"]').content="light";document.querySelector('meta[name="theme-color"]').content="#F6F5F3"}}catch(e){}document.documentElement.classList.add("js")</script>
   <link rel="icon" type="image/png" href="/assets/img/icons_download/escudo.png">
   <link rel="apple-touch-icon" href="/assets/img/icons_download/HackOn_Cuadrado_2027_Blanco.png">
   <meta property="og:type" content="website">
@@ -15,9 +16,8 @@
   <meta property="og:description" content="HackOn 2027, el primer evento de ciberseguridad de la URJC: 19 y 20 de febrero de 2027. Ponencias, talleres y CTF abiertos a todo el mundo.">
   <meta property="og:image" content="https://hackon.es/assets/img/pics_2026/3.jpg">
   <meta property="og:locale" content="es_ES">
-  <link rel="preload" href="/assets/fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/hackon.css">
-  <script>document.documentElement.classList.add('js')</script>
   <script type="module" src="/assets/js/hackon.js"></script>
   <!-- END site-head -->
 </head>
@@ -26,7 +26,10 @@
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="site-logo" href="/"><img src="/assets/img/icons_download/HackOn_Horizontal_2027_Negro-480.webp" width="480" height="134" alt="HackOn 2027 — inicio"></a>
+    <a class="site-logo" href="/" aria-label="HackOn 2027 — inicio">
+      <img class="logo--on-dark" src="/assets/img/icons_download/HackOn_Horizontal_2027_Blanco-480.webp" width="480" height="134" alt="">
+      <img class="logo--on-light" src="/assets/img/icons_download/HackOn_Horizontal_2027_Negro-480.webp" width="480" height="134" alt="" loading="lazy">
+    </a>
     <nav class="site-nav" aria-label="Principal">
       <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
         <svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"/></svg><span>Menú</span>
@@ -54,136 +57,118 @@
         <li class="nav-cta"><a class="btn" href="/cfp.html">CFP</a></li>
       </ul>
     </nav>
+    <button class="theme-toggle" type="button">
+      <svg class="icon theme-to-light" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-sun"/></svg>
+      <svg class="icon theme-to-dark" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-moon"/></svg>
+      <span class="visually-hidden theme-to-light">Encender las luces (modo claro)</span>
+      <span class="visually-hidden theme-to-dark">Apagar las luces (modo oscuro)</span>
+    </button>
   </div>
 </header>
 <!-- END site-header -->
 
 <main id="contenido">
 
-  <section class="hero" aria-labelledby="hero-h">
-    <div class="wrap hero__notice">
-      <span class="label">Novedades</span>
-      <p>Estad atentos a nuestras redes sociales para no perderos nada. <a class="link" href="#contacto">Redes</a></p>
-      <!-- Aviso anterior (comentado en el original): <p><i>#HackOn2022</i> finalmente <strong>será online</strong> &nbsp&nbsp•&nbsp&nbsp Estate atento a nuestras redes sociales para próximas novedades</p> -->
-    </div>
-    <div class="wrap hero__grid">
-      <div class="hero__text">
-        <p class="label hero__enter" style="--n:0">HKN-2027 · 9.ª EDICIÓN</p>
-        <h1 id="hero-h"><span class="w"><span style="--i:0">El</span></span> <span class="w"><span style="--i:1">primer</span></span> <span class="w"><span style="--i:2">evento</span></span> <span class="w"><span style="--i:3">de</span></span> <span class="w"><span style="--i:4">Ciberseguridad</span></span> <span class="w"><span style="--i:5">en</span></span> <span class="w"><span style="--i:6">la</span></span> <span class="w"><span style="--i:7">URJC</span></span></h1>
-        <p class="hero__date hero__enter" style="--n:1"><mark class="marker">19 y 20 de febrero de 2027</mark></p>
-        <dl class="facts hero__enter" style="--n:2">
-          <div><dt class="label">Fecha</dt><dd>19–20.02.2027</dd></div>
-          <div><dt class="label">Cuenta atrás</dt><dd><time class="countdown" datetime="2027-02-19T09:00:00+01:00" data-countdown>19.02.2027 · 09:00</time></dd></div>
-        </dl>
-        <p class="hero__cta hero__enter" style="--n:3">
-          <a class="btn" href="/cfp.html">Envía tu propuesta al CFP<svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-arrow-right"/></svg></a>
-          <a class="btn btn--secondary" href="#agenda">Ver la agenda</a>
-        </p>
-      </div>
-      <div class="hero__photo">
-        <img src="/assets/img/pics_2026/3-1600.webp" srcset="/assets/img/pics_2026/3-800.webp 800w, /assets/img/pics_2026/3-1600.webp 1600w" sizes="(min-width: 64rem) 40vw, 100vw" width="1600" height="1067" alt="Aula llena de asistentes durante una ponencia de HackOn 2026" fetchpriority="high" decoding="async">
-      </div>
+  <section class="cartel" aria-labelledby="hero-h">
+    <div class="wrap cartel__grid">
+      <p class="cartel__date"><time datetime="2027-02-19">Vie 19</time> + <time datetime="2027-02-20">Sáb 20</time> febrero 2027 · 9.ª edición</p>
+      <h1 id="hero-h" class="cartel__title">
+        <span class="cartel__line cartel__line--a">El primer evento de</span>
+        <span class="cartel__line cartel__line--b">Ciberseguridad</span>
+        <span class="cartel__line cartel__line--c">en la URJC</span>
+        <span class="cartel__ink" aria-hidden="true">
+          <span class="cartel__line cartel__line--a">El primer evento de</span>
+          <span class="cartel__line cartel__line--b">Ciberseguridad</span>
+          <span class="cartel__line cartel__line--c">en la URJC</span>
+        </span>
+      </h1>
+      <ul class="cartel__lineup">
+        <li><a href="/charlas/charlas.html">Ponencias</a></li>
+        <li><a href="/talleres/talleres.html">Talleres</a></li>
+        <li><a href="/ctf.html">CTF por equipos</a></li>
+        <li><span class="cartel__redact" aria-hidden="true"></span> Ponentes por anunciar</li>
+      </ul>
+      <p class="cartel__cta">
+        <a class="pulsera" href="/cfp.html"><span>Manda tu propuesta al CFP</span><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-arrow-right"/></svg><span class="pulsera__stamp" aria-hidden="true">HKN 2027</span></a>
+        <a class="link" href="#agenda">Ver la agenda</a>
+      </p>
+      <p class="cartel__count">Faltan <time class="countdown" datetime="2027-02-19T09:00:00+01:00" data-countdown>19.02.2027 · 09:00</time></p>
+      <p class="cartel__notice">Las novedades salen antes en redes: síguenos para no perderte nada. <a class="link" href="#contacto">Ir a redes</a></p>
+      <figure class="cartel__plate">
+        <img src="/assets/img/pics_2026/3-1600.webp" srcset="/assets/img/pics_2026/3-800.webp 800w, /assets/img/pics_2026/3-1600.webp 1600w" sizes="(min-width: 64rem) 33vw, 100vw" width="1600" height="1067" alt="Aula llena de asistentes durante una ponencia de HackOn 2026" fetchpriority="high" decoding="async">
+      </figure>
     </div>
   </section>
 
-  <!--
-  BLOQUE «INSCRIPCIÓN» (comentado, listo para descomentar; original en index.html:97-117)
-  <section class="section">
-    <div class="wrap">
-      <div class="callout callout--brand">
-        <p class="label">INSCRIPCIONES</p>
-        <h2>Inscripciones ya disponibles</h2>
-        <ul class="index">
-          <li>
-            <h3><a href="http://hackon.seeknhack.es/">Inscripciones para #HackOn2027</a></h3>
-            <span class="index__action" aria-hidden="true">http://hackon.seeknhack.es/ <svg class="icon" focusable="false"><use href="/assets/img/icons.svg#i-arrow-right"/></svg></span>
-          </li>
-          <li>
-            <h3><a href="https://hackon.ctfd.io/">El CTF está disponible en</a></h3>
-            <span class="index__action" aria-hidden="true">https://hackon.ctfd.io/ <svg class="icon" focusable="false"><use href="/assets/img/icons.svg#i-arrow-right"/></svg></span>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </section>
-  -->
+  <div class="cinta" aria-hidden="true">
+    <p class="cinta__track"><span>Vie 19.02</span><b>+</b><span>Sáb 20.02</span><b>+</b><span>Ponencias</span><b>+</b><span>Talleres</span><b>+</b><span>CTF</span><b>+</b><span>URJC</span><b>+</b><!-- misma secuencia otra vez --><span>Vie 19.02</span><b>+</b><span>Sáb 20.02</span><b>+</b><span>Ponencias</span><b>+</b><span>Talleres</span><b>+</b><span>CTF</span><b>+</b><span>URJC</span><b>+</b></p>
+  </div>
 
   <section class="statement" aria-label="La idea principal">
-    <div class="wrap grid">
-      <p class="label col-1-2">La idea principal</p>
-      <p class="statement__text col-3-11"><span class="w">El</span> <span class="w">tema</span> <span class="w">central</span> <span class="w">del</span> <span class="w">evento</span> <span class="w">“HackOn”</span> <span class="w">es</span> <span class="w">la</span> <span class="w">ciberseguridad</span> <span class="w">o</span> <span class="w">seguridad</span> <span class="w">informática,</span> <mark class="marker"><span class="w">abierta</span> <span class="w">a</span> <span class="w">todo</span> <span class="w">el</span> <span class="w">mundo</span> <span class="w">y</span> <span class="w">desde</span> <span class="w">niveles</span> <span class="w">básicos.</span></mark></p>
+    <div class="wrap">
+      <p class="statement__text"><span class="w">HackOn</span> <span class="w">va</span> <span class="w">de</span> <span class="w">ciberseguridad</span> <span class="w">(o</span> <span class="w">seguridad</span> <span class="w">informática,</span> <span class="w">si</span> <span class="w">te</span> <span class="w">pones</span> <span class="w">formal)</span> <span class="w">y</span> <span class="w">está</span> <mark class="marker"><span class="w">abierto</span> <span class="w">a</span> <span class="w">todo</span> <span class="w">el</span> <span class="w">mundo,</span> <span class="w">también</span> <span class="w">si</span> <span class="w">empiezas</span> <span class="w">desde</span> <span class="w">cero</span></mark>.</p>
     </div>
   </section>
 
   <section class="section" id="info" aria-labelledby="info-h">
     <div class="wrap">
-      <div class="section-head section-head--left">
-        <p class="label">§ 01</p>
-        <h2 id="info-h">¿Qué somos?</h2>
+      <div class="section-head">
+        <h2 id="info-h">¿Qué es esto de HackOn?</h2>
       </div>
       <div class="grid">
-        <div class="col-1-5">
-          <p class="display" aria-hidden="true"><span class="plus">+</span>1.000</p>
-          <h3>Ediciones pasadas</h3>
-          <p>Llevamos desde 2019 celebrando este evento y más de 1.000 personas ya han participado y disfrutado de él.</p>
-          <div class="zoom">
+        <div class="col-1-5 info__lead">
+          <p class="big">Desde 2019, más de <span class="big__num">1.000</span> personas han pasado por HackOn.</p>
+          <div class="zoom" data-develop>
             <img src="/assets/img/pics_2026/6-1600.webp" srcset="/assets/img/pics_2026/6-800.webp 800w, /assets/img/pics_2026/6-1600.webp 1600w" sizes="(min-width: 64rem) 30rem, 100vw" width="1600" height="1200" alt="Equipo de voluntarios de HackOn 2026 posando ante el photocall" loading="lazy" decoding="async">
           </div>
         </div>
-        <dl class="numbered col-7-12">
+        <dl class="defs col-6-12">
           <div>
             <dt>Organización</dt>
-            <dd>HackOn es organizado por alumnos voluntarios del Grado en Ingeniería de la Ciberseguridad, pionero en España.</dd>
+            <dd>Lo montamos estudiantes voluntarios del Grado en Ingeniería de la Ciberseguridad de la URJC, pionero en España.</dd>
           </div>
           <div>
             <dt>Colaboradores</dt>
-            <dd>Este evento no sería posible sin la participación voluntaria de los ponentes y organizaciones que se ofrecen a compartir su conocimiento.</dd>
+            <dd>Nada de esto existiría sin los ponentes y organizaciones que vienen, de forma voluntaria, a compartir lo que saben.</dd>
           </div>
           <div>
             <dt>Ponencias</dt>
-            <dd>Los ponentes tratarán todo tipo de temas relacionados con la ciberseguridad, cibercrimen, ciberinteligencia, derecho digital, etc.</dd>
+            <dd>Charlas sobre todo lo que toca la ciberseguridad: cibercrimen, ciberinteligencia, derecho digital y mucho más.</dd>
           </div>
           <div>
             <dt>Actividades</dt>
-            <dd>Desarrolla tu set de habilidades con nuestras actividades prácticas, como talleres, sesiones de Q&amp;A y competiciones CTF.</dd>
+            <dd>Mánchate las manos: talleres, sesiones de preguntas (Q&amp;A) y competiciones CTF para subir de nivel.</dd>
           </div>
         </dl>
       </div>
     </div>
   </section>
 
-  <section class="section on-ink" id="agenda" aria-labelledby="agenda-h">
+  <section class="section on-plate" id="agenda" aria-labelledby="agenda-h">
     <div class="wrap">
       <div class="section-head">
-        <p class="label">§ 02</p>
         <h2 id="agenda-h">Agenda</h2>
-        <p class="section-head__aside"><span class="badge badge--marker">Actividades disponibles próximamente ...</span></p>
+        <p class="section-head__aside"><span class="badge badge--marker">Horarios muy pronto</span></p>
       </div>
-      <p class="lead">Estas son las actividades que realizaremos en HackOn 2027</p>
-      <!--
-      <p><a class="btn btn--on-ink-secondary" href="assets/ics/allevents.ics"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-calendar"/></svg>Añadir al calendario</a></p>
-      -->
+      <p class="lead">Dos días y tres formas de vivir HackOn 2027:</p>
       <div class="facts">
-        <div><p class="label">DÍA 1 · VIE 19.02.2027</p></div>
-        <div><p class="label">DÍA 2 · SÁB 20.02.2027</p></div>
+        <div><p class="label">Día 1 · Vie 19.02.2027</p></div>
+        <div><p class="label">Día 2 · Sáb 20.02.2027</p></div>
       </div>
-      <ul class="index index--agenda">
+      <ul class="index lineup">
         <li>
-          <p class="index__code">A/01</p>
-          <h3><a href="/charlas/charlas.html">Ponencias</a></h3>
-          <p class="index__desc">Consulta toda la lista de ponencias impartidas por profesionales del más alto nivel. ¡No te las pierdas!</p>
-          <span class="index__action" aria-hidden="true">¡Consulta los detalles aquí! <svg class="icon" focusable="false"><use href="/assets/img/icons.svg#i-arrow-right"/></svg></span>
+          <h3><a href="/charlas/charlas.html"><span class="lineup__name">Ponencias</span></a></h3>
+          <p class="index__desc">Profesionales de primer nivel contando lo que hacen de verdad. Mira la lista completa.</p>
+          <span class="index__action" aria-hidden="true">Ver ponencias <svg class="icon" focusable="false"><use href="/assets/img/icons.svg#i-arrow-right"/></svg></span>
         </li>
         <li>
-          <p class="index__code">A/02</p>
-          <h3><a href="/talleres/talleres.html">Talleres</a></h3>
-          <p class="index__desc">Podrás aprender de manera práctica conceptos y técnicas útiles en el día a día. <strong>¡Las plazas son limitadas!</strong></p>
-          <span class="index__action" aria-hidden="true">¡Elige cuál te interesa más! <svg class="icon" focusable="false"><use href="/assets/img/icons.svg#i-arrow-right"/></svg></span>
+          <h3><a href="/talleres/talleres.html"><span class="lineup__name">Talleres</span></a></h3>
+          <p class="index__desc">Aprende haciendo: técnicas que vas a usar de verdad. <strong>Ojo, las plazas son limitadas.</strong></p>
+          <span class="index__action" aria-hidden="true">Elige tu taller <svg class="icon" focusable="false"><use href="/assets/img/icons.svg#i-arrow-right"/></svg></span>
         </li>
         <li>
-          <p class="index__code">A/03</p>
-          <h3><a href="/ctf.html">CTF</a></h3>
-          <p class="index__desc">Pon a prueba tus habilidades y aprende jugando. ¡La mejor forma de adentrarte en el mundillo y mejorar!</p>
+          <h3><a href="/ctf.html"><span class="lineup__name">CTF</span></a></h3>
+          <p class="index__desc">Ponte a prueba y aprende jugando. La mejor puerta de entrada al mundillo.</p>
           <span class="index__action" aria-hidden="true">Seas noob o hacker... ¡participa! <svg class="icon" focusable="false"><use href="/assets/img/icons.svg#i-arrow-right"/></svg></span>
         </li>
       </ul>
@@ -193,50 +178,47 @@
   <section class="section" id="noticias" aria-labelledby="noticias-h">
     <div class="wrap">
       <div class="section-head">
-        <p class="label">§ 03</p>
         <h2 id="noticias-h">Noticias</h2>
-        <p class="section-head__aside">HackOn 2027 · Registro</p>
       </div>
-      <p class="lead">Aquí podrás ver todas las novedades sobre HackOn.</p>
+      <p class="lead">Todo lo que va pasando con HackOn, en un sitio.</p>
       <ol class="log">
         <li>
           <span class="badge log__topic">EDICIÓN</span>
-          <p class="log__text">La edición 2027 se celebrará el 19 y 20 de febrero</p>
+          <p class="log__text">Fecha cerrada: HackOn 2027 será el 19 y 20 de febrero.</p>
         </li>
         <li>
           <span class="badge log__topic">INSCRIPCIÓN</span>
-          <p class="log__text">¡Las inscripciones abrirán pronto!</p>
+          <p class="log__text">Las inscripciones abren pronto. Muy pronto.</p>
         </li>
         <li>
           <span class="badge log__topic">CTF</span>
-          <p class="log__text">¡CTF por equipos!</p>
+          <p class="log__text">Este año el CTF es por equipos: ve buscando equipo.</p>
           <a class="log__link" href="https://hackon.ctfd.io/" target="_blank" rel="noopener">Plataforma CTFd<svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-arrow-up-right"/></svg><span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
         </li>
         <li>
           <span class="badge log__topic">ENTRENAMIENTO</span>
-          <p class="log__text">¡Entrena con los retos del CTF de la edición 2022!</p>
+          <p class="log__text">¿Quieres calentar? Entrena con los retos del CTF 2022.</p>
           <a class="log__link" href="/2022/retos.html">Retos del CTF 2022<svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-arrow-right"/></svg></a>
         </li>
       </ol>
-      <p class="label log__foot">Novedades próximamente</p>
+      <p class="label log__foot">Más novedades, pronto.</p>
     </div>
   </section>
 
   <section class="section section--alt" id="imagenes" aria-labelledby="imagenes-h">
     <div class="wrap">
       <div class="section-head">
-        <p class="label">§ 04</p>
-        <h2 id="imagenes-h">Imágenes</h2>
+        <h2 id="imagenes-h">Así fue HackOn 2026</h2>
       </div>
-      <p class="lead">Fotografías de la edición de 2026</p>
+      <p class="lead">Pulsa cualquier foto para verla en grande.</p>
       <div class="contact-sheet">
-        <a class="frame frame--lead" href="/assets/img/pics_2026/1-1600.webp" data-lightbox>
+        <a class="frame frame--lead" href="/assets/img/pics_2026/1-1600.webp" data-lightbox data-develop>
           <img src="/assets/img/pics_2026/1-1600.webp" srcset="/assets/img/pics_2026/1-800.webp 800w, /assets/img/pics_2026/1-1600.webp 1600w" sizes="(min-width: 64rem) 42rem, 100vw" width="1600" height="1200" alt="Ponente explicando la enumeración de permisos en Google Cloud ante el público de HackOn 2026" loading="lazy" decoding="async">
         </a>
-        <a class="frame" href="/assets/img/pics_2026/4-1600.webp" data-lightbox>
+        <a class="frame" href="/assets/img/pics_2026/4-1600.webp" data-lightbox data-develop>
           <img src="/assets/img/pics_2026/4-1600.webp" srcset="/assets/img/pics_2026/4-800.webp 800w, /assets/img/pics_2026/4-1600.webp 1600w" sizes="(min-width: 64rem) 30rem, 100vw" width="1600" height="900" alt="Ponente presentando ante el aula durante HackOn 2026" loading="lazy" decoding="async">
         </a>
-        <a class="frame" href="/assets/img/pics_2026/5-1600.webp" data-lightbox>
+        <a class="frame" href="/assets/img/pics_2026/5-1600.webp" data-lightbox data-develop>
           <img src="/assets/img/pics_2026/5-1600.webp" srcset="/assets/img/pics_2026/5-800.webp 800w, /assets/img/pics_2026/5-1600.webp 1600w" sizes="(min-width: 64rem) 30rem, 100vw" width="1600" height="900" alt="Asistentes con sus portátiles siguiendo un taller práctico en HackOn 2026" loading="lazy" decoding="async">
         </a>
         <a class="frame frame--wide" href="/assets/img/pics_2026/2-1600.webp" data-lightbox data-develop>

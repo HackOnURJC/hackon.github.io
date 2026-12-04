@@ -2,4 +2,7 @@
 .idea/**
 .claude/**
 .agents/**
+.impeccable/**
 skills-lock.json
+DESIGN.md
+PRODUCT.md

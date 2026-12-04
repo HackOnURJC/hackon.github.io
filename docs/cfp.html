@@ -5,20 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="refresh" content="0; url=https://forms.cloud.microsoft/e/EW9gJLzDHT">
   <!-- BEGIN site-head v1 -->
-  <title>Redirigiendo… · HackOn 2027</title>
+  <title>Te llevamos al formulario del CFP… · HackOn 2027</title>
   <meta name="description" content="Envía tu propuesta al CFP de HackOn 2027.">
-  <meta name="color-scheme" content="light">
-  <meta name="theme-color" content="#FFFFFF">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#140C0B">
+  <script>try{if(localStorage.getItem("hackon-theme")==="light"){document.querySelector('meta[name="color-scheme"]').content="light";document.querySelector('meta[name="theme-color"]').content="#F6F5F3"}}catch(e){}document.documentElement.classList.add("js")</script>
   <link rel="icon" type="image/png" href="/assets/img/icons_download/escudo.png">
   <link rel="apple-touch-icon" href="/assets/img/icons_download/HackOn_Cuadrado_2027_Blanco.png">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Redirigiendo… · HackOn 2027">
+  <meta property="og:title" content="Te llevamos al formulario del CFP… · HackOn 2027">
   <meta property="og:description" content="Envía tu propuesta al CFP de HackOn 2027.">
   <meta property="og:image" content="https://hackon.es/assets/img/pics_2026/3.jpg">
   <meta property="og:locale" content="es_ES">
-  <link rel="preload" href="/assets/fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/hackon.css">
-  <script>document.documentElement.classList.add('js')</script>
   <!-- END site-head -->
 </head>
 <body>
@@ -26,7 +26,10 @@
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="site-logo" href="/"><img src="/assets/img/icons_download/HackOn_Horizontal_2027_Negro-480.webp" width="480" height="134" alt="HackOn 2027 — inicio"></a>
+    <a class="site-logo" href="/" aria-label="HackOn 2027 — inicio">
+      <img class="logo--on-dark" src="/assets/img/icons_download/HackOn_Horizontal_2027_Blanco-480.webp" width="480" height="134" alt="">
+      <img class="logo--on-light" src="/assets/img/icons_download/HackOn_Horizontal_2027_Negro-480.webp" width="480" height="134" alt="" loading="lazy">
+    </a>
     <nav class="site-nav" aria-label="Principal">
       <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
         <svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"/></svg><span>Menú</span>
@@ -54,6 +57,12 @@
         <li class="nav-cta"><a class="btn" href="/cfp.html">CFP</a></li>
       </ul>
     </nav>
+    <button class="theme-toggle" type="button">
+      <svg class="icon theme-to-light" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-sun"/></svg>
+      <svg class="icon theme-to-dark" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-moon"/></svg>
+      <span class="visually-hidden theme-to-light">Encender las luces (modo claro)</span>
+      <span class="visually-hidden theme-to-dark">Apagar las luces (modo oscuro)</span>
+    </button>
   </div>
 </header>
 <!-- END site-header -->
@@ -61,8 +70,7 @@
 <main id="contenido">
   <div class="wrap">
     <div class="page-head">
-      <p class="label">HKN-2027 / CFP</p>
-      <h1>Redirigiendo…</h1>
+      <h1>Te llevamos al formulario del CFP…</h1>
       <p>Si no se te redirige automáticamente, por favor, <a class="link" href="https://forms.cloud.microsoft/e/EW9gJLzDHT">haz clic aquí</a>.</p>
     </div>
   </div>
